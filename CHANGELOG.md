@@ -22,6 +22,23 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [0.2.12] - 2026-12-05
+
+- TAG: [v0.2.12][0.2.12t]
+- COVERAGE: 96.60% -- 142/147 lines in 3 files
+- BRANCH COVERAGE: 84.38% -- 54/64 branches in 3 files
+- 22.86% documented
+
+### Changed
+
 - [kc] kettle-jem/template: updated 51 project files since the last release:
   - code and tests (2)
   - configuration (1)
@@ -48,17 +65,11 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
   guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
   and badges; `SECURITY.md` now directs vulnerability reports to GitHub Private
   Vulnerability Reporting.
-
-### Fixed
-
-### Security
 
 ## [0.2.11] - 2026-11-15
 
@@ -368,7 +379,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Initial release
 
-[Unreleased]: https://github.com/galtzo-floss/yard-timekeeper/compare/v0.2.11...HEAD
+[Unreleased]: https://github.com/galtzo-floss/yard-timekeeper/compare/v0.2.12...HEAD
+[0.2.12]: https://github.com/galtzo-floss/yard-timekeeper/compare/v0.2.11...v0.2.12
+[0.2.12t]: https://github.com/galtzo-floss/yard-timekeeper/releases/tag/v0.2.12
 [0.2.11]: https://github.com/galtzo-floss/yard-timekeeper/compare/v0.2.10...v0.2.11
 [0.2.11t]: https://github.com/galtzo-floss/yard-timekeeper/releases/tag/v0.2.11
 [0.2.10]: https://github.com/galtzo-floss/yard-timekeeper/compare/v0.2.9...v0.2.10
