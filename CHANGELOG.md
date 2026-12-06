@@ -22,9 +22,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 14 project files since the last release:
-  - workflows (14)
-
 ### Deprecated
 
 ### Removed
@@ -32,6 +29,18 @@ Please file a bug if you notice a violation of semantic versioning.
 ### Fixed
 
 ### Security
+
+## [0.2.13] - 2026-12-05
+
+- TAG: [v0.2.13][0.2.13t]
+- COVERAGE: 96.60% -- 142/147 lines in 3 files
+- BRANCH COVERAGE: 84.38% -- 54/64 branches in 3 files
+- 22.86% documented
+
+### Changed
+
+- [kc] kettle-jem/template: updated 14 project files since the last release:
+  - workflows (14)
 
 ## [0.2.12] - 2026-12-05
 
@@ -382,7 +391,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Initial release
 
-[Unreleased]: https://github.com/galtzo-floss/yard-timekeeper/compare/v0.2.12...HEAD
+[Unreleased]: https://github.com/galtzo-floss/yard-timekeeper/compare/v0.2.13...HEAD
+[0.2.13]: https://github.com/galtzo-floss/yard-timekeeper/compare/v0.2.12...v0.2.13
+[0.2.13t]: https://github.com/galtzo-floss/yard-timekeeper/releases/tag/v0.2.13
 [0.2.12]: https://github.com/galtzo-floss/yard-timekeeper/compare/v0.2.11...v0.2.12
 [0.2.12t]: https://github.com/galtzo-floss/yard-timekeeper/releases/tag/v0.2.12
 [0.2.11]: https://github.com/galtzo-floss/yard-timekeeper/compare/v0.2.10...v0.2.11
