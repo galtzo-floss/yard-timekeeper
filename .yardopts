@@ -3,6 +3,7 @@
 --plugin yaml
 --plugin junk
 --plugin relative_markdown_links
+--plugin galtzo
 --readme tmp/yard-fence/README.md
 --charset utf-8
 --markup markdown

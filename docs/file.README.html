@@ -1,18 +1,31 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
     <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
 <title>
   File: README
   
     &mdash; Documentation by YARD 0.9.44
   
 </title>
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem("theme");
+      if (t === "light" || t === "dark") {
+        document.documentElement.setAttribute("data-theme", t);
+      }
+    } catch (e) {}
+  })();
+</script>
 
   <link rel="stylesheet" href="css/style.css" type="text/css">
 
   <link rel="stylesheet" href="css/common.css" type="text/css">
+
+  <link rel="stylesheet" href="css/yard_galtzo.css" type="text/css">
 
 <script type="text/javascript">
   pathId = "README";
@@ -24,26 +37,99 @@
 
   <script type="text/javascript" charset="utf-8" src="js/app.js"></script>
 
+  <script type="text/javascript" charset="utf-8" src="js/yard_galtzo.js"></script>
+
 
   </head>
-  <body>
+  <body class="yard-galtzo-page">
     <div id="main_progress" aria-hidden="true"></div>
 
-    <div class="nav_wrap">
-      <iframe id="nav" src="file_list.html?1"></iframe>
-      <div id="resizer"></div>
+    <header class="yard-galtzo-header" role="banner">
+  <div class="yard-galtzo-header-bar">
+    <div class="yard-galtzo-brand-group">
+      <a class="yard-galtzo-wordmark" href="https://galtzo.com">
+        <span class="yard-galtzo-wordmark-mark" aria-hidden="true">G</span>
+        <span>Galtzo FLOSS</span>
+      </a>
+
+      <nav class="yard-galtzo-nav" aria-label="Galtzo navigation">
+        
+          <a
+            href="https://galtzo.com"
+            class=""
+            
+          >Galtzo</a>
+        
+          <a
+            href="index.html"
+            class="is-active"
+            aria-current="page"
+          >Docs</a>
+        
+          <a
+            href="https://github.com/galtzo-floss"
+            class=""
+            
+          >GitHub</a>
+        
+          <a
+            href="https://rubygems.org/profiles/pboling"
+            class=""
+            
+          >RubyGems</a>
+        
+          <a
+            href="https://discord.gg/3qme4XHNKN"
+            class=""
+            
+          >Discord</a>
+        
+      </nav>
     </div>
 
-    <div id="main" tabindex="-1">
-      <div id="header">
-        <div id="menu">
+    <div class="yard-galtzo-theme-switch" role="group" aria-label="Color theme">
+      <button type="button" class="yard-galtzo-theme-btn is-active" data-galtzo-theme-choice="system" aria-pressed="true">System</button>
+      <button type="button" class="yard-galtzo-theme-btn" data-galtzo-theme-choice="light" aria-pressed="false">Light</button>
+      <button type="button" class="yard-galtzo-theme-btn" data-galtzo-theme-choice="dark" aria-pressed="false">Dark</button>
+    </div>
+  </div>
+
+  
+  
+    
+    <div class="yard-galtzo-board-slot">
+      <div id="yard-galtzo-board" aria-label="yard-timekeeper statistics as of 2026-12-07">
+        <div class="yard-galtzo-board-fallback">
+          
+            <a href="https://rubygems.org/gems/yard-timekeeper">
+              <span class="yard-galtzo-board-fallback-label">VERSION</span>
+              <span class="yard-galtzo-board-fallback-value">v0.2.13 (latest)</span>
+            </a>
+          
+        </div>
+      </div>
+      <script type="application/json" id="yard-galtzo-board-data">{"label":"yard-timekeeper statistics as of 2026-12-07","interval":5000,"rows":[{"label":"VERSION","value":"v0.2.13 (latest)","href":"https://rubygems.org/gems/yard-timekeeper"},{"label":"RELEASED","value":"2026-12-06","href":"https://rubygems.org/gems/yard-timekeeper"},{"label":"DOWNLOADS (2026-12-07)","value":"32,958","href":"https://rubygems.org/gems/yard-timekeeper"},{"label":"MIN RUBY","value":">= 3.2.0","href":"https://rubygems.org/gems/yard-timekeeper"},{"label":"FIRST RELEASE","value":"2026-05-23","href":"https://rubygems.org/gems/yard-timekeeper"},{"label":"RELEASES","value":"15","href":"https://rubygems.org/gems/yard-timekeeper"}]}</script>
+    </div>
+  
+</header>
+
+
+    <div class="yard-galtzo-workspace">
+      <div class="nav_wrap">
+        <iframe id="nav" title="Documentation navigation" src="file_list.html?1"></iframe>
+        <div id="resizer"></div>
+      </div>
+
+      <div id="main" tabindex="-1">
+        <div id="header">
+          <div id="menu">
   
     <a href="_index.html">Index</a> &raquo; 
     <span class="title">File: README</span>
   
 </div>
 
-        <div id="search">
+          <div id="search">
   
     <a class="full_list_link" id="class_list_link"
         href="class_list.html">
@@ -56,10 +142,10 @@
     </a>
   
 </div>
-        <div class="clear"></div>
-      </div>
+          <div class="clear"></div>
+        </div>
 
-      <div id="content"><div id='filecontents'><p><a href="https://github.com/galtzo-floss/yard-timekeeper"><img alt="yard-timekeeper Logo by Aboling0, CC BY-SA 4.0" src="https://logos.galtzo.com/assets/images/galtzo-floss/yard-timekeeper/avatar-128px.svg" width="14%" align="right"></a></p>
+        <div id="content"><div id='filecontents'><p><a href="https://github.com/galtzo-floss/yard-timekeeper"><img alt="yard-timekeeper Logo by Aboling0, CC BY-SA 4.0" src="https://logos.galtzo.com/assets/images/galtzo-floss/yard-timekeeper/avatar-128px.svg" width="14%" align="right"></a></p>
 
 <h1 id="️-yardtimekeeper">🕰️ Yard::Timekeeper</h1>
 
@@ -581,12 +667,13 @@ If you sign up with <a href="https://go.cloudroom.dev/u9f53f181a">my referral li
 <!-- kettle-jem:metadata:end --></p>
 </div></div>
 
-      <div id="footer">
+        <div id="footer">
   Generated on Mon Jun 22 13:07:34 2026 by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
   0.9.44 (ruby-4.0.5).
 </div>
 
+      </div>
     </div>
   </body>
 </html>
