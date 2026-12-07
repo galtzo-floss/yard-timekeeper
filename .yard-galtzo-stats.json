@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "gem_name": "yard-timekeeper",
+  "documented_version": "0.2.13",
+  "snapshot_date": "2026-12-07",
+  "latest_stable_version": "0.2.13",
+  "latest_stable_release_date": "2026-12-06",
+  "min_ruby_version": ">= 3.2.0",
+  "lifetime_downloads": 32958,
+  "first_release_date": "2026-05-23",
+  "release_count": 15,
+  "rubygems_url": "https://rubygems.org/gems/yard-timekeeper"
+}
